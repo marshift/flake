@@ -13,8 +13,6 @@ mkIf osConfig.swamp.gaming.prism-launcher.enable {
     enable = true;
     settings = {
       Language = "en_GB";
-      ApplicationTheme = "Windows";
-      IconTheme = "breeze_light";
 
       TheCat = true;
       CatOpacity = 30;
