@@ -36,6 +36,7 @@ in
       extensions = [
         "icpgjfneehieebagbmdbhnlpiopdcmna" # New Tab Redirect
         "hhinaapppaileiechjoiifaancjggfjm" # Web Scrobbler
+        "jinjaccalgkegednnccohejagnlnfdag" # Violentmonkey
       ];
     };
   };
