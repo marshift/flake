@@ -23,13 +23,13 @@ in
       # "Cannot set `commandLineArgs` when `package` is null for helium."
       commandLineArgs = mkIf isLinux [
         "--no-first-run"
-        (enableFeature true "gpu-rasterization")
-        (enableFeature true "oop-rasterization")
         (enableFeature true "parallel-downloading")
         (enableFeature true "experimental-web-platform-features")
 
-        "--ignore-gpu-blocklist"
-        "--disable-gpu-driver-bug-workaround"
+        # "--ozone-platform=x11"
+        # (enableFeature true "vulkan")
+        # (enableFeature true "unsafe-webgpu")
+        (enableFeature true "gpu-rasterization")
         (enableFeature true "zero-copy")
       ];
 

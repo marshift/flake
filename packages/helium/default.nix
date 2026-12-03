@@ -150,6 +150,7 @@ stdenv.mkDerivation {
               with pkgs;
               [
                 libGL
+                vulkan-loader
                 libvdpau
                 libva
                 pipewire
